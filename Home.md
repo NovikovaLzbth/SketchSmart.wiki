@@ -175,7 +175,8 @@ Xcode.
 
 ## Диаграмма вариантов использования
 
-<img width="443" alt="Снимок экрана 2025-05-21 в 15 09 17" src="https://github.com/user-attachments/assets/001b0279-a629-4a22-89e0-645b62c07ea5" />
+<img width="413" alt="Снимок экрана 2025-05-21 в 15 21 16" src="https://github.com/user-attachments/assets/7230fe3b-5aa6-412d-b4aa-e79b59250a1d" />
+
 
 
 
