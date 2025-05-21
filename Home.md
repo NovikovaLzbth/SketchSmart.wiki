@@ -172,3 +172,9 @@ Xcode.
 6. Прочее 
 
 Не требуется.
+
+## Диаграмма вариантов использования
+
+<img width="482" alt="Снимок экрана 2025-05-21 в 13 58 42" src="https://github.com/user-attachments/assets/905eef37-6559-431d-aead-6ef875fdbb3a" />
+
+
