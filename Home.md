@@ -177,6 +177,10 @@ Xcode.
 
 <img width="413" alt="Снимок экрана 2025-05-21 в 15 21 16" src="https://github.com/user-attachments/assets/7230fe3b-5aa6-412d-b4aa-e79b59250a1d" />
 
+## Диаграмма Классов
+
+<img width="551" alt="Снимок экрана 2025-05-22 в 14 03 05" src="https://github.com/user-attachments/assets/f279e51b-a259-4169-87cc-ada436a813b3" />
+
 
 
 
