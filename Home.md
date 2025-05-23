@@ -181,6 +181,11 @@ Xcode.
 
 <img width="551" alt="Снимок экрана 2025-05-22 в 14 03 05" src="https://github.com/user-attachments/assets/f279e51b-a259-4169-87cc-ada436a813b3" />
 
+## Диаграмма Компонентов
+
+<img width="530" alt="Снимок экрана 2025-05-23 в 14 22 44" src="https://github.com/user-attachments/assets/0c787b90-e609-4147-bc14-67f5ecc99c7a" />
+
+
 
 
 
