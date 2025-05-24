@@ -185,6 +185,11 @@ Xcode.
 
 <img width="530" alt="Снимок экрана 2025-05-23 в 14 22 44" src="https://github.com/user-attachments/assets/0c787b90-e609-4147-bc14-67f5ecc99c7a" />
 
+## Диаграмма последовательности
+
+![Диаграмма последовательностей2](https://github.com/user-attachments/assets/348df150-5cae-4b0c-9cae-bc1b866f19eb)
+
+
 
 
 
