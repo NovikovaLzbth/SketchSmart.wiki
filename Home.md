@@ -189,6 +189,10 @@ Xcode.
 
 ![Диаграмма последовательностей2](https://github.com/user-attachments/assets/348df150-5cae-4b0c-9cae-bc1b866f19eb)
 
+## Ссылка на скачивание
+
+![qr](https://github.com/user-attachments/assets/ef9dc828-641f-42d4-9a3a-210209b5158f)
+
 
 
 
