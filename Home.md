@@ -237,6 +237,14 @@ Xcode.
 
 Т11: 1-2-3-13-3-14
 
+<img width="640" alt="Снимок экрана 2025-06-04 в 19 43 34" src="https://github.com/user-attachments/assets/5ce78da2-486d-4a6c-8948-b36d68d89337" />
+
+<img width="639" alt="Снимок экрана 2025-06-04 в 19 44 00" src="https://github.com/user-attachments/assets/b5b63cb3-1448-4374-8637-a44350fba3bc" />
+
+<img width="638" alt="Снимок экрана 2025-06-04 в 19 44 24" src="https://github.com/user-attachments/assets/0686d2d5-7d43-4935-80e2-e5724208b982" />
+
+
+
 ## Ссылка на скачивание
 
 ![qr](https://github.com/user-attachments/assets/ef9dc828-641f-42d4-9a3a-210209b5158f)
