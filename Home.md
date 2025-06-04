@@ -189,6 +189,16 @@ Xcode.
 
 ![Диаграмма последовательностей2](https://github.com/user-attachments/assets/348df150-5cae-4b0c-9cae-bc1b866f19eb)
 
+## Функциональное тестирование
+
+<img width="928" alt="Снимок экрана 2025-06-04 в 18 04 39" src="https://github.com/user-attachments/assets/69c02ed5-1640-4c96-83fa-b3a8a7402237" />
+
+## Интеграционное тестирование
+
+<img width="317" alt="Снимок экрана 2025-06-04 в 18 22 15" src="https://github.com/user-attachments/assets/0180b516-8a32-42d4-af5d-21a39fcf414a" />
+
+
+
 ## Ссылка на скачивание
 
 ![qr](https://github.com/user-attachments/assets/ef9dc828-641f-42d4-9a3a-210209b5158f)
