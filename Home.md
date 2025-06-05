@@ -195,7 +195,7 @@ Xcode.
 
 ## Диаграмма последовательности
 
-![Диаграмма последовательностей2](https://github.com/user-attachments/assets/348df150-5cae-4b0c-9cae-bc1b866f19eb)
+![Диаграмма последовательностей2](https://github.com/user-attachments/assets/0ce32387-5faf-426e-868d-4ac5c4d05c1c)
 
 ## Функциональное тестирование
 
