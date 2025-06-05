@@ -183,7 +183,7 @@ Xcode.
 
 ## Диаграмма вариантов использования
 
-<img width="413" alt="Снимок экрана 2025-05-21 в 15 21 16" src="https://github.com/user-attachments/assets/7230fe3b-5aa6-412d-b4aa-e79b59250a1d" />
+<img width="401" alt="Снимок экрана 2025-06-05 в 20 19 45" src="https://github.com/user-attachments/assets/efe5f252-d9de-44ca-bd65-ef8fc6d17203" />
 
 ## Диаграмма Классов
 
