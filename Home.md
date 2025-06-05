@@ -243,7 +243,9 @@ Xcode.
 
 <img width="638" alt="Снимок экрана 2025-06-04 в 19 44 24" src="https://github.com/user-attachments/assets/0686d2d5-7d43-4935-80e2-e5724208b982" />
 
+## Руководство оператора
 
+[Руководство оператора.docx](https://github.com/user-attachments/files/20604532/default.docx)
 
 ## Ссылка на скачивание
 
