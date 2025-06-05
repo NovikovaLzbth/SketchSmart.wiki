@@ -187,11 +187,11 @@ Xcode.
 
 ## Диаграмма Классов
 
-<img width="551" alt="Снимок экрана 2025-05-22 в 14 03 05" src="https://github.com/user-attachments/assets/f279e51b-a259-4169-87cc-ada436a813b3" />
+<img width="406" alt="Снимок экрана 2025-06-05 в 20 24 46" src="https://github.com/user-attachments/assets/4bcfaa1a-b178-4375-9136-23cfd4e5d7a0" />
 
 ## Диаграмма Компонентов
 
-<img width="530" alt="Снимок экрана 2025-05-23 в 14 22 44" src="https://github.com/user-attachments/assets/0c787b90-e609-4147-bc14-67f5ecc99c7a" />
+<img width="471" alt="Снимок экрана 2025-06-05 в 20 27 20" src="https://github.com/user-attachments/assets/887d0510-4609-431a-9835-aa9d34e8a4d6" />
 
 ## Диаграмма последовательности
 
