@@ -1,3 +1,42 @@
+## Цель
+
+Основная цель мобильного приложения «SketchSmart» заключается в обучение графическому дизайну. Приложение предоставляет пользователю необходимую теорию, видеоуроки, тесты по пройденной теории, а также мини-игру для развития цветовосприятия.
+
+## Задачи, необходимые для решения поставленной цели
+
+1. Реализация модулей: Локальное хранилище, Навигация;
+2. Тестирование обработки ошибок;
+3. Непосредственное написание кода;
+4. Тестирование на различных устройствах;
+5. Устранение возникших ошибок.
+
+## Требования
+
+**Функциональные требования**
+
+1. Просмотр теории;
+2. Выбор конкретной теории; 
+3. Просмотр тестов; 
+4. Просмотр ошибок при выполнении теста; 
+5. Просмотр правильных ответов при выполнении теста; 
+6. Выбор конкретного теста для прохождения; 
+7. Прохождение игры для цветовосприятия; 
+8. Просмотр результатов прохождения игры.
+
+**Нефункциональные требования**
+
+1. Минимальный объем памяти на устройстве не менее 200 МБ; 
+2. Отображение графики, текста без заметных искажений;
+3. Соответствие гайдлайнам Apple.
+
+## Техническое задание
+
+[ТЗ.docx](https://github.com/user-attachments/files/20973850/default.docx)
+
+## Спецификация
+
+[Спецификация.docx](https://github.com/user-attachments/files/20973852/default.docx)
+
 ## Техническое задание
 **Название** 
 
@@ -197,9 +236,35 @@ Xcode.
 
 ![Диаграмма последовательностей2](https://github.com/user-attachments/assets/0ce32387-5faf-426e-868d-4ac5c4d05c1c)
 
-## Функциональное тестирование
+## Средства разработки
+
+<img width="924" alt="Снимок экрана 2025-06-30 в 09 37 45" src="https://github.com/user-attachments/assets/95d76ea0-8bc5-4ab3-85b0-e5cb3f22118c" />
+
+<img width="251" alt="Снимок экрана 2025-06-30 в 09 38 14" src="https://github.com/user-attachments/assets/caf74a03-684d-4a1e-9955-570d88077b7a" />
+
+<img width="416" alt="Снимок экрана 2025-06-30 в 09 38 33" src="https://github.com/user-attachments/assets/81263737-3142-435d-a397-03cb36516d6b" />
+
+## Окна
+
+<img width="171" alt="image" src="https://github.com/user-attachments/assets/26e42869-fa20-4a3b-888c-7ef8b11b6345" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/2d83f616-47ab-4ba5-b3d0-610fb27c7bcc" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/dde0610c-575a-4f1a-a8aa-8bc45e56a524" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/71a750ea-141d-4314-b84b-3d960c1ad82d" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/ec016216-2278-4e69-a2f0-8fa6ee132825" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/da8a5934-cc8d-4339-9b3d-7ccdeedbe7e9" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/0a5d630d-eae7-41f3-a433-c67fdf87c62e" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/87224ebd-9746-47be-bb53-0f22dab822ba" />
+<img width="171" alt="image" src="https://github.com/user-attachments/assets/31b0257e-844d-47ea-9202-652339b210e3" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/1c6f6b41-e115-4943-987e-2112ad2aba87" />
+<img width="171" alt="image" src="https://github.com/user-attachments/assets/66d68f10-666a-4521-b2a4-34606588f2e8" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/3c4cfa75-f330-4339-b1b3-a4c26fae9307" />
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/e3ef8a24-5c34-418b-a2e9-35ec2f9be94e" />
+
+## Модульное тестирование
 
 <img width="928" alt="Снимок экрана 2025-06-04 в 18 04 39" src="https://github.com/user-attachments/assets/69c02ed5-1640-4c96-83fa-b3a8a7402237" />
+
+<img width="701" alt="Снимок экрана 2025-06-30 в 09 49 17" src="https://github.com/user-attachments/assets/8f7bce4c-ef3b-414b-8b23-e210ea6128a0" />
 
 ## Интеграционное тестирование
 
@@ -255,9 +320,11 @@ Xcode.
 
 [Руководство оператора.docx](https://github.com/user-attachments/files/20604532/default.docx)
 
-## Ссылка на скачивание
+## Заключение
 
-![qr](https://github.com/user-attachments/assets/ef9dc828-641f-42d4-9a3a-210209b5158f)
+Мобильное приложение "SketchSmart" было успешно разработано, протестировано и отлажено в среде разработки Xcode с использованием архитектурного подхода MVVM и базы данных CoreData. В результате выполнения проекта можно считать достигнутой поставленную цель - создание приложения для обучения графическому дизайну. В процессе работы над проектом была изучена документация, проанализированы современные подходы к разработке iOS-приложений, а также выполнены функциональные требования. В ходе разработки были успешно реализованы все ключевые функции: система управления данными для теории, функционал прохождения тестов, возможность просмотра теории.
+
+
 
 
 
