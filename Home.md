@@ -133,6 +133,10 @@
 
 <img width="638" alt="Снимок экрана 2025-06-04 в 19 44 24" src="https://github.com/user-attachments/assets/0686d2d5-7d43-4935-80e2-e5724208b982" />
 
+## Системное тестирование
+
+<img width="436" alt="image" src="https://github.com/user-attachments/assets/1336ff44-7e7a-49c6-9549-c4bb351ec58c" />
+
 ## Руководство оператора
 
 [Руководство оператора.docx](https://github.com/user-attachments/files/20604532/default.docx)
