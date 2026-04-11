@@ -58,11 +58,7 @@
 
 ## Средства разработки
 
-<img width="924" alt="Снимок экрана 2025-06-30 в 09 37 45" src="https://github.com/user-attachments/assets/95d76ea0-8bc5-4ab3-85b0-e5cb3f22118c" />
-
-<img width="251" alt="Снимок экрана 2025-06-30 в 09 38 14" src="https://github.com/user-attachments/assets/caf74a03-684d-4a1e-9955-570d88077b7a" />
-
-<img width="416" alt="Снимок экрана 2025-06-30 в 09 38 33" src="https://github.com/user-attachments/assets/81263737-3142-435d-a397-03cb36516d6b" />
+![Untitled](https://github.com/user-attachments/assets/4d47bd1c-981c-4557-8f57-cfa432408b17)
 
 ## Окна
 
