@@ -42,7 +42,7 @@
 
 ## Диаграмма вариантов использования
 
-<img width="401" alt="Снимок экрана 2025-06-05 в 20 19 45" src="https://github.com/user-attachments/assets/efe5f252-d9de-44ca-bd65-ef8fc6d17203" />
+![ДВИ](https://github.com/user-attachments/assets/b065a9bc-01fc-4b36-ade8-19ec644c4498)
 
 ## Диаграмма Классов
 
