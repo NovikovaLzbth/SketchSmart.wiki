@@ -58,7 +58,7 @@
 
 ## Средства разработки
 
-![Untitled](https://github.com/user-attachments/assets/1237b2b4-39ff-42c2-af50-b82e5c273f46)
+![Untitled](https://github.com/user-attachments/assets/5b7269ae-90da-4f5c-88e7-342edd451f11)
 
 ## Окна
 
