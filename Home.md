@@ -124,11 +124,8 @@
 
 Т24: 1-2-3-5-6-26-6-27 (теория мышление)
 
-<img width="640" alt="Снимок экрана 2025-06-04 в 19 43 34" src="https://github.com/user-attachments/assets/5ce78da2-486d-4a6c-8948-b36d68d89337" />
+<img width="629" height="905" alt="Снимок экрана 2026-04-14 204643" src="https://github.com/user-attachments/assets/a3f06b54-fc89-4c58-8b19-702b792b7152" />
 
-<img width="639" alt="Снимок экрана 2025-06-04 в 19 44 00" src="https://github.com/user-attachments/assets/b5b63cb3-1448-4374-8637-a44350fba3bc" />
-
-<img width="638" alt="Снимок экрана 2025-06-04 в 19 44 24" src="https://github.com/user-attachments/assets/0686d2d5-7d43-4935-80e2-e5724208b982" />
 
 ## Системное тестирование
 
