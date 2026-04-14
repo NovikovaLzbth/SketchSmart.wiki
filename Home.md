@@ -52,9 +52,9 @@
 
 <img width="741" height="301" alt="Диаграмма Компонентов" src="https://github.com/user-attachments/assets/6bf9457f-b459-4078-9351-e6ca83e9dd5b" />
 
-## Диаграмма последовательности
+## Диаграмма деятельности
 
-![Диаграмма последовательностей2](https://github.com/user-attachments/assets/0ce32387-5faf-426e-868d-4ac5c4d05c1c)
+<img width="1041" height="1101" alt="Диаграмма Деятельности" src="https://github.com/user-attachments/assets/0f8eebf2-25ac-49fc-a316-7bb2a9a28154" />
 
 ## Средства разработки
 
