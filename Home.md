@@ -44,11 +44,11 @@
 
 ![ДВИ](https://github.com/user-attachments/assets/b065a9bc-01fc-4b36-ade8-19ec644c4498)
 
-## Диаграмма Классов
+## Диаграмма классов
 
 <img width="771" height="331" alt="Диаграмма Классов drawio" src="https://github.com/user-attachments/assets/de87ece9-8d73-488f-8951-e2eec1842de3" />
 
-## Диаграмма Компонентов
+## Диаграмма компонентов
 
 <img width="741" height="301" alt="Диаграмма Компонентов" src="https://github.com/user-attachments/assets/6bf9457f-b459-4078-9351-e6ca83e9dd5b" />
 
