@@ -46,11 +46,11 @@
 
 ## Диаграмма Классов
 
-<img width="406" alt="Снимок экрана 2025-06-05 в 20 24 46" src="https://github.com/user-attachments/assets/4bcfaa1a-b178-4375-9136-23cfd4e5d7a0" />
+<img width="771" height="331" alt="Диаграмма Классов drawio" src="https://github.com/user-attachments/assets/de87ece9-8d73-488f-8951-e2eec1842de3" />
 
 ## Диаграмма Компонентов
 
-<img width="471" alt="Снимок экрана 2025-06-05 в 20 27 20" src="https://github.com/user-attachments/assets/887d0510-4609-431a-9835-aa9d34e8a4d6" />
+<img width="741" height="301" alt="Диаграмма Компонентов" src="https://github.com/user-attachments/assets/6bf9457f-b459-4078-9351-e6ca83e9dd5b" />
 
 ## Диаграмма последовательности
 
