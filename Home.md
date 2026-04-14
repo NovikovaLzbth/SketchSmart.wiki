@@ -62,7 +62,7 @@
 
 ## Окна
 
-![экраны](https://github.com/user-attachments/assets/f4fdc94c-ed6a-422a-b513-dc008d614f9a)
+![экраны](https://github.com/user-attachments/assets/82ba08cc-594d-4450-b722-c67e46425af9)
 
 ## Модульное тестирование
 
