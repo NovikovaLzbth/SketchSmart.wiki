@@ -62,19 +62,7 @@
 
 ## Окна
 
-<img width="171" alt="image" src="https://github.com/user-attachments/assets/26e42869-fa20-4a3b-888c-7ef8b11b6345" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/2d83f616-47ab-4ba5-b3d0-610fb27c7bcc" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/dde0610c-575a-4f1a-a8aa-8bc45e56a524" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/71a750ea-141d-4314-b84b-3d960c1ad82d" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/ec016216-2278-4e69-a2f0-8fa6ee132825" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/da8a5934-cc8d-4339-9b3d-7ccdeedbe7e9" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/0a5d630d-eae7-41f3-a433-c67fdf87c62e" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/87224ebd-9746-47be-bb53-0f22dab822ba" />
-<img width="171" alt="image" src="https://github.com/user-attachments/assets/31b0257e-844d-47ea-9202-652339b210e3" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/1c6f6b41-e115-4943-987e-2112ad2aba87" />
-<img width="171" alt="image" src="https://github.com/user-attachments/assets/66d68f10-666a-4521-b2a4-34606588f2e8" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/3c4cfa75-f330-4339-b1b3-a4c26fae9307" />
-<img width="173" alt="image" src="https://github.com/user-attachments/assets/e3ef8a24-5c34-418b-a2e9-35ec2f9be94e" />
+![экраны](https://github.com/user-attachments/assets/f4fdc94c-ed6a-422a-b513-dc008d614f9a)
 
 ## Модульное тестирование
 
