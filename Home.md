@@ -136,9 +136,9 @@
 
 <img width="436" alt="image" src="https://github.com/user-attachments/assets/1336ff44-7e7a-49c6-9549-c4bb351ec58c" />
 
-## Руководство оператора
+## Руководство пользователя
 
-[Руководство оператора.docx](https://github.com/user-attachments/files/20604532/default.docx)
+[Руководство пользователя.docx](https://github.com/user-attachments/files/26721647/default.docx)
 
 ## Заключение
 
